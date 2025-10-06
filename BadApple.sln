@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36408.4
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BadAppleCS", "BadAppleCS\BadAppleCS.csproj", "{6ABEB888-4978-40F4-A92B-4208C2847374}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6ABEB888-4978-40F4-A92B-4208C2847374}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6ABEB888-4978-40F4-A92B-4208C2847374}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6ABEB888-4978-40F4-A92B-4208C2847374}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6ABEB888-4978-40F4-A92B-4208C2847374}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BCC3AA8E-68BA-4DAB-8AE8-05654AEDD3FA}
+	EndGlobalSection
+EndGlobal
